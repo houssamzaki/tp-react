@@ -1,7 +1,7 @@
 export function add(contact){
     return {
         type: "add",
-        paylod: contact
+        payload: contact
     }
 }
 
