@@ -1,4 +1,4 @@
-export function reducer(state = [{ id, name, price, qnt }], action) {
+export function reducer(state = [], action) {
   switch (action.type) {
     case "add": {
       const id = (state.at(-1)?.id ?? 0) + 1;
